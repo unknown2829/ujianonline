@@ -1,0 +1,6 @@
+{
+  "name": "SMK Prima Unggul Attendance",
+  "description": "Sistem aplikasi absensi mandiri untuk karyawan (guru & staf) dan absensi siswa di SMK Prima Unggul.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

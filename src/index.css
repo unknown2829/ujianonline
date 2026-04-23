@@ -1,0 +1,17 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  
+  --color-primary: #B91C1C;
+  --color-primary-dark: #991B1B;
+  --color-secondary: #FACC15;
+  --color-secondary-dark: #EAB308;
+}
+
+@layer base {
+  body {
+    @apply font-sans text-neutral-900 bg-neutral-50;
+  }
+}
